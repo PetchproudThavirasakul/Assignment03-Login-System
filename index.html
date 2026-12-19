@@ -1,22 +1,32 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login System</title>
+
+    <meta name="description" content="Login System - Sign in to your account">
+
+    <title>Login System | Welcome Back</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="login-container">
-        <h1>Welcome Back!</h1>
-        <p>Please login to your account</p>
+    <main class="login-container">
+
+        <header class="login-header">
+            <h1>Welcome Back!</h1>
+            <p>Please login to your account</p>
+        </header>
 
         <form id="loginForm">
+
             <div class="form-group">
                 <label for="username">Username</label>
+
                 <input
                     type="text"
                     id="username"
@@ -29,6 +39,7 @@
 
             <div class="form-group">
                 <label for="password">Password</label>
+
                 <input
                     type="password"
                     id="password"
@@ -39,13 +50,26 @@
                 >
             </div>
 
-            <button type="submit">Login</button>
+            <button type="submit">
+                Login
+            </button>
+
         </form>
 
-        <p id="result" role="alert" aria-live="polite"></p>
-    </div>
+        <p
+            id="result"
+            role="status"
+            aria-live="polite"
+        ></p>
+
+        <footer class="login-footer">
+            <p>&copy; 2026 Login System</p>
+        </footer>
+
+    </main>
 
     <script src="script.js"></script>
 
 </body>
 </html>
+```
