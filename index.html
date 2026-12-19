@@ -1,51 +1,48 @@
-
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login System</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <div class="login-container">
-
         <h1>Welcome Back!</h1>
-
         <p>Please login to your account</p>
 
         <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter your username"
+                    autocomplete="username"
+                    required
+                >
+            </div>
 
-            <label for="username">Username</label>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
 
-            <input
-                type="text"
-                id="username"
-                placeholder="Enter your username"
-            >
-
-            <label for="password">Password</label>
-
-            <input
-                type="password"
-                id="password"
-                placeholder="Enter your password"
-            >
-
-            <button type="submit">
-                Login
-            </button>
-
+            <button type="submit">Login</button>
         </form>
 
-        <p id="result"></p>
-
+        <p id="result" role="alert" aria-live="polite"></p>
     </div>
 
     <script src="script.js"></script>
